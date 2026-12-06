@@ -97,3 +97,13 @@ variable "mimir_password" {
   type        = string
   description = "mimir password"
 }
+
+variable "mimir_access_key" {
+  type        = string
+  description = "mimir access key"
+}
+
+variable "mimir_secret_key" {
+  type        = string
+  description = "mimir secret key"
+}

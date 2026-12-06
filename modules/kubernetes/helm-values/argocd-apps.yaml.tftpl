@@ -63,16 +63,16 @@ applications:
     project: default
     sources:
       - repoURL: https://github.com/richardpct/argocd-apps.git
-        targetRevision: HEAD
+        targetRevision: upgrade
         path: loki/extra-manifests
       - repoURL: oci://ghcr.io/grafana-community/helm-charts/loki
         chart: loki
-        targetRevision: 16.1.0
+        targetRevision: 21.6.6
         helm:
           valueFiles:
           - $myrepo/loki/values.yaml
       - repoURL: https://github.com/richardpct/argocd-apps.git
-        targetRevision: HEAD
+        targetRevision: upgrade
         ref: myrepo
     destination:
       server: https://kubernetes.default.svc
@@ -92,16 +92,16 @@ applications:
     project: default
     sources:
       - repoURL: https://github.com/richardpct/argocd-apps.git
-        targetRevision: HEAD
+        targetRevision: upgrade
         path: mimir/extra-manifests
       - repoURL: https://grafana.github.io/helm-charts
         chart: mimir-distributed
-        targetRevision: 6.1.0-weekly.394
+        targetRevision: 6.3.0-weekly.423
         helm:
           valueFiles:
             - $myrepo/mimir/values.yaml
       - repoURL: https://github.com/richardpct/argocd-apps.git
-        targetRevision: HEAD
+        targetRevision: upgrade
         ref: myrepo
     destination:
       server: https://kubernetes.default.svc

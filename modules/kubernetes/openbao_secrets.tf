@@ -51,7 +51,10 @@ resource "vault_kv_secret_v2" "mimir" {
   name      = "secret"
   data_json = jsonencode(
     {
-      htpasswd = var.mimir_htpasswd
+      htpasswd              = var.mimir_htpasswd
+      AWS_ACCESS_KEY_ID     = var.mimir_access_key,
+      AWS_SECRET_ACCESS_KEY = var.mimir_secret_key,
+
     }
   )
 }
