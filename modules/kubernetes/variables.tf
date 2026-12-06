@@ -1,6 +1,6 @@
 locals {
   kube_config         = "~/.kube/config"
-  gateway_api_version = "v1.6.1"
+  gateway_api_version = "v1.7.0"
 }
 
 variable "region" {
@@ -96,6 +96,16 @@ variable "mimir_htpasswd" {
 variable "mimir_password" {
   type        = string
   description = "mimir password"
+}
+
+variable "mimir_access_key" {
+  type        = string
+  description = "mimir access key"
+}
+
+variable "mimir_secret_key" {
+  type        = string
+  description = "mimir secret key"
 }
 
 variable "namespace_secrets" {

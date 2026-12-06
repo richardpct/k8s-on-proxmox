@@ -19,5 +19,7 @@ module "kubernetes" {
   loki_password                   = var.loki_password
   mimir_htpasswd                  = var.mimir_htpasswd
   mimir_password                  = var.mimir_password
+  mimir_access_key                = var.mimir_access_key
+  mimir_secret_key                = var.mimir_secret_key
   namespace_secrets               = ["alloy", "authentik", "ceph-csi", "docker-registry", "gitlab", "loki", "mimir", "openbao", "prometheus"]
 }

@@ -9,7 +9,7 @@ applications:
     sources:
       - repoURL: https://charts.external-secrets.io
         chart: external-secrets
-        targetRevision: 2.5.0
+        targetRevision: 2.15.0
         helm:
           valueFiles:
             - $myrepo/external-secrets/values.yaml
@@ -71,7 +71,7 @@ applications:
         path: ceph-csi/extra-manifests
       - repoURL: https://ceph.github.io/csi-charts
         chart: ceph-csi-cephfs
-        targetRevision: 3.16.2
+        targetRevision: 3.18.2
         helm:
           valueFiles:
             - $myrepo/ceph-csi/values.yaml
@@ -106,7 +106,7 @@ applications:
         path: authentik/extra-manifests
       - repoURL: https://charts.goauthentik.io
         chart: authentik
-        targetRevision: 2026.5.2
+        targetRevision: 2026.11.0
         helm:
           valueFiles:
             - $myrepo/authentik/values.yaml

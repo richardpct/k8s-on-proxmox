@@ -2,7 +2,8 @@
 # Manual edits may be lost in future updates.
 
 provider "registry.opentofu.org/hashicorp/aws" {
-  version = "6.50.0"
+  version     = "6.50.0"
+  constraints = "6.50.0"
   hashes = [
     "h1:+O6KyHYn4EU8IbTvNzRanYsDZfdzQ2Lmyo4YDiah0Cg=",
     "h1:+uZ1cbFZ24lLp9FLGQEAhAwsJhvlO8Fpn9f7WfFElWc=",
