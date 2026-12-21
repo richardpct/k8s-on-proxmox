@@ -1,6 +1,6 @@
 locals {
   kube_config         = "~/.kube/config"
-  gateway_api_version = "v1.7.0"
+  gateway_api_version = "v1.7.1"
 }
 
 variable "region" {
